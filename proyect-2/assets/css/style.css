@@ -1,0 +1,137 @@
+/* =======================
+   VARIABLES GLOBALES
+======================= */
+:root {
+  --color-bg: #fff6fb;
+  --color-primary: #ff69b4;
+  --color-primary-dark: #d94d96;
+  --color-secondary: #ffb6d5;
+  --color-accent: #a0005a;
+  --color-text: #333;
+  --color-subtext: #444;
+  --color-muted: #7a0044;
+  --radius-card: 15px;
+  --shadow-card: 0 4px 10px rgba(255, 105, 180, 0.2);
+  --shadow-card-hover: 0 8px 16px rgba(255, 105, 180, 0.4);
+  --transition: 0.3s ease;
+  --font-main: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* =======================
+   ESTILOS GENERALES
+======================= */
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  margin: 0;
+  padding: 0;
+}
+
+/* =======================
+   ENCABEZADO
+======================= */
+header {
+  background: linear-gradient(
+    135deg,
+    var(--color-secondary),
+    var(--color-primary)
+  );
+  border-bottom: 3px solid var(--color-primary-dark);
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  font-weight: bold;
+  color: var(--color-accent);
+}
+header p {
+  max-width: 800px;
+  margin: auto;
+  color: var(--color-muted);
+}
+
+/* =======================
+   SECCIÓN OBJETIVOS
+======================= */
+section h2 {
+  color: var(--color-accent);
+  font-weight: bold;
+}
+section ul.list-group li {
+  background-color: #ffe6f2;
+  border: none;
+  padding: 12px;
+  font-size: 1.05rem;
+  border-left: 4px solid var(--color-primary);
+}
+
+/* =======================
+   TARJETAS FUNDADORAS
+======================= */
+.founders-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.founder-card {
+  width: 260px;
+  background-color: #fff;
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition), box-shadow var(--transition);
+  text-align: center;
+  overflow: hidden;
+}
+.founder-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-card-hover);
+}
+.founder-card h3 {
+  color: var(--color-accent);
+  font-size: 1.4rem;
+  margin-top: 10px;
+}
+.founder-card p {
+  font-size: 0.95rem;
+  color: var(--color-subtext);
+}
+.founder-image {
+  background-color: var(--color-secondary);
+  height: 150px;
+  width: 100%;
+}
+
+/* =======================
+   BOTONES
+======================= */
+.btn-custom {
+  background-color: var(--color-primary);
+  border: none;
+  color: #fff;
+  padding: 8px 15px;
+  border-radius: 20px;
+  transition: background-color var(--transition);
+  cursor: pointer;
+}
+.btn-custom:hover {
+  background-color: var(--color-primary-dark);
+}
+
+/* =======================
+   FORMULARIO DE CONTACTO
+======================= */
+section.bg-light {
+  background-color: #ffe6f2 !important;
+  padding: 30px;
+}
+form label {
+  font-weight: 500;
+  color: var(--color-muted);
+}
+form .form-control {
+  border-radius: 10px;
+  border: 1px solid;
+}
